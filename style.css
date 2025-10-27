@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  margin: 0;
+  padding: 40px;
+}
+
+.container {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 10px;
+}
+
+header {
+  background-color: blueviolet;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 10px;
+}
+
+.articles {
+  display: grid;
+  gap: 10px;
+}
+
+article {
+  background-color: lightgray;
+  padding: 10px;
+  text-align: center;
+  border-radius: 4px;
+}
+
+aside {
+  background-color: lightblue;
+  text-align: center;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+footer {
+  background-color: gold;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+  border-radius: 4px;
+}
